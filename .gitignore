@@ -1,2 +1,9 @@
 # Python cache files
 **/__pycache__
+
+# LaTeX build artifacts
+**/*.toc
+**/*.aux
+**/*.out
+**/*.synctex.gz
+**/*.log
