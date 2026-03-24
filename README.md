@@ -1,6 +1,6 @@
 # STOL Aircraft Simulation
 
-Jet/vortex lattice simulation of a STOL aircraft demonstrator.
+Jet vortex sheet (JVS) simulation of a STOL aircraft demonstrator.
 
 ## Licensing
 
